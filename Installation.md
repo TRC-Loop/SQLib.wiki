@@ -8,6 +8,8 @@ pip3 install SQLibEngine
 ```
 _NOTE: if you are on Windows, try using `pip` instead of `pip3`._
 
+_Funfact: The PyPi package is called SQLibEngine instead of SQLib because SQLib was already taken._
+
 #### Still got problems? 
 Your python interpreter may not be found. Try one of these:
 ```bash
